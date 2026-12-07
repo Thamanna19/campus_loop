@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "41921384779",
+    "project_id": "campus-loop-c42e5",
+    "storage_bucket": "campus-loop-c42e5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:41921384779:android:d2ec78bd4719771a0598ce",
+        "android_client_info": {
+          "package_name": "com.example.campus_loop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBojS_fFsvsPkPN6dIa4MCoqFGCbCTNv2E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
