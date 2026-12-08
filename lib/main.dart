@@ -10,6 +10,7 @@ import 'dart:async';
 
 import 'chat_screen.dart';
 import 'chat_service.dart';
+import 'payments_screen.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -1638,6 +1639,12 @@ Widget listingCard(Listing item) {
               'Saved items',
               () => setState(() => currentTab = 2),
             ),
+            profileOption(Icons.payments_outlined, 'Payments', () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (_) => const PaymentsScreen()),
+              );
+            }),
             profileOption(Icons.shopping_bag_outlined, 'My borrowed items'),
             profileOption(Icons.handshake_outlined, 'My lent items'),
             profileOption(Icons.settings_outlined, 'Settings'),
