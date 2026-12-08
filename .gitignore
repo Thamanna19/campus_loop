@@ -50,3 +50,8 @@ app.*.map.json
 # Flutter SDK cloned during Vercel builds
 /flutter/
 .vercel
+
+# Local secrets (Razorpay, Firebase API key). Never commit.
+.env
+.env.*
+!.env.example
